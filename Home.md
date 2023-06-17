@@ -8,4 +8,7 @@ From a system design perspective, it enables
 - Evolution of the workflow
 - Customization of the flow as requirements change
 
-Refer https://nifi.apache.org/developer-guide.html for details  
+Refer Overview https://nifi.apache.org/docs/nifi-docs/html/overview.html
+Refer User guide https://nifi.apache.org/docs/nifi-docs/html/user-guide.html
+Refer Developer guide https://nifi.apache.org/developer-guide.html for details  
+
